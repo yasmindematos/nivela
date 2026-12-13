@@ -2,8 +2,6 @@
 
 > **Cada aluno, um nível acima.** O back-office do professor autônomo de idiomas: alunos, aulas, planos e pagamentos em um só lugar, com a evolução de cada aluno à vista.
 
-![CI](https://github.com/yasmindematos/nivela/actions/workflows/ci.yml/badge.svg)
-
 > ⚠️ **Projeto fictício de portfólio.** Nivela não é uma empresa real. Este repositório documenta um projeto de **Product Engineering de ponta a ponta**: da descoberta do problema ao deploy.
 
 ## Por que este projeto existe
