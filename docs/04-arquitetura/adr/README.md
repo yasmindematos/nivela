@@ -1,0 +1,32 @@
+# Architecture Decision Records (ADRs)
+
+Um ADR registra **uma decisão técnica importante**: o contexto, as opções consideradas e o porquê da escolha. Recrutadores e times de engenharia valorizam muito isso, porque mostra raciocínio, não só código.
+
+| Nº | Decisão | Status |
+|---|---|---|
+| [0001](0001-monolito-modular.md) | Monólito modular em vez de microsserviços | Aceita |
+| [0002](0002-react-fastapi.md) | React + FastAPI como stack | Aceita |
+| [0003](0003-sqlite-dev-postgres-prod.md) | SQLite em desenvolvimento, Postgres em produção | Aceita |
+| [0004](0004-multi-tenancy-teacher-id.md) | Multi-tenancy com coluna `teacher_id` | Aceita |
+
+## Modelo para novos ADRs
+
+```markdown
+# ADR-XXXX: Título
+
+- **Status:** Proposta | Aceita | Substituída por ADR-YYYY
+- **Data:** AAAA-MM-DD
+
+## Contexto
+Qual problema precisamos resolver?
+
+## Opções consideradas
+1. Opção A: prós / contras
+2. Opção B: prós / contras
+
+## Decisão
+Escolhemos ... porque ...
+
+## Consequências
+O que fica mais fácil? O que fica mais difícil?
+```

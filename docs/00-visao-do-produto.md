@@ -1,0 +1,56 @@
+# Visão do Produto: Aulora
+
+> **Aviso:** Aulora é um produto **fictício**, criado como projeto de portfólio de Product Engineering. Empresas, usuários e números aqui são hipotéticos.
+
+## Em uma frase
+
+**Aulora é o "back-office" do professor autônomo de idiomas:** alunos, agenda, planos de aula e cobrança em um só lugar, para que o professor passe menos tempo com planilhas e mais tempo ensinando.
+
+## O problema
+
+Professores autônomos de idiomas (aulas particulares, online ou presenciais) costumam gerenciar o negócio com uma colcha de retalhos:
+
+| Tarefa | Ferramenta típica hoje | Dor |
+|---|---|---|
+| Lista de alunos | Planilha / WhatsApp | Informação espalhada, sem histórico |
+| Agenda | Google Agenda | Remarcações manuais, faltas sem registro |
+| Planos de aula | Google Docs / Word | Difícil reaproveitar e acompanhar progresso |
+| Cobrança | Pix manual + anotações | Esquece quem pagou, constrangimento ao cobrar |
+
+O resultado: **horas por semana em tarefas administrativas** que não geram receita, e perda de dinheiro com aulas não cobradas.
+
+## Para quem
+
+**Público principal (ICP):** professor autônomo de idiomas com 5 a 30 alunos ativos, que dá aulas online ou presenciais e cobra por pacote ou mensalidade.
+
+Detalhes em [personas](01-discovery/personas.md).
+
+## Proposta de valor
+
+1. **Tudo do aluno em um lugar:** contato, nível, objetivos, histórico de aulas e pagamentos.
+2. **Agenda que entende aulas:** registrar presença, falta e remarcação com um clique.
+3. **Planos de aula reaproveitáveis:** biblioteca de modelos ligada ao progresso de cada aluno.
+4. **Cobrança sem constrangimento:** saber quem deve, quanto, e enviar lembrete pronto.
+
+## O que Aulora **não** é (pelo menos no MVP)
+
+- Não é uma plataforma de videochamada (o professor continua usando Meet/Zoom).
+- Não é um marketplace para encontrar alunos.
+- Não é um LMS para escolas grandes.
+
+Dizer "não" deixa o MVP pequeno o bastante para ser construído em 8 semanas.
+
+## Modelo de negócio (hipotético)
+
+| Plano | Preço/mês | Limite |
+|---|---|---|
+| Free | R$ 0 | até 5 alunos |
+| Pro | R$ 39 | alunos ilimitados, lembretes de cobrança, relatórios |
+
+Hipótese a validar: o gatilho para pagar é **passar de 5 alunos**, quando a planilha começa a doer.
+
+## Princípios de produto
+
+- **Simples antes de completo:** cada tela resolve um trabalho.
+- **Mobile-friendly:** professores consultam a agenda entre aulas, no celular.
+- **Dados do professor são do professor:** exportação fácil, sem aprisionamento.

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Banco local
+*.db
+
+# Node
+node_modules/
+dist/
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Editor / ferramentas locais
+.vscode/
+.idea/
+.claude/
+.DS_Store

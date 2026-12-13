@@ -1,0 +1,45 @@
+"""Ponto de entrada da API do Aulora.
+
+Rodar em desenvolvimento:   fastapi dev app/main.py
+Documentação interativa:    http://localhost:8000/docs
+"""
+
+import os
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+from app.database import create_db_and_tables
+from app.routers import students
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    create_db_and_tables()  # roda uma vez quando o servidor sobe
+    yield
+
+
+app = FastAPI(
+    title="Aulora API",
+    description="API do Aulora, SaaS fictício de gestão para professores de idiomas.",
+    version="0.1.0",
+    lifespan=lifespan,
+)
+
+# CORS: autoriza o frontend (outro endereço) a chamar esta API
+FRONTEND_URL = os.getenv("FRONTEND_URL", "http://localhost:5173")
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[FRONTEND_URL],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+app.include_router(students.router)
+
+
+@app.get("/health", tags=["infra"])
+def health():
+    """Usado para checar se a API está no ar (útil no deploy)."""
+    return {"status": "ok"}
