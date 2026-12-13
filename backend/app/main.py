@@ -1,4 +1,4 @@
-"""Ponto de entrada da API do Aulora.
+"""Ponto de entrada da API da Nivela.
 
 Rodar em desenvolvimento:   fastapi dev app/main.py
 Documentação interativa:    http://localhost:8000/docs
@@ -21,8 +21,8 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="Aulora API",
-    description="API do Aulora, SaaS fictício de gestão para professores de idiomas.",
+    title="Nivela API",
+    description="API da Nivela, SaaS fictício de gestão para professores de idiomas.",
     version="0.1.0",
     lifespan=lifespan,
 )

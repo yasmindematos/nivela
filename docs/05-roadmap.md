@@ -25,6 +25,7 @@ Ritmo sugerido: 6 a 10 horas por semana.
 
 ## Backlog (v2, depois do MVP)
 
+- Evolução do aluno: histórico de mudanças de nível (A1 → C2) e relatório de progresso para compartilhar com o aluno
 - Pagamento online com Stripe em modo de teste
 - Portal do aluno (ver próximas aulas e pagamentos)
 - Lembretes automáticos de cobrança por e-mail

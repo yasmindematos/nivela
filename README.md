@@ -1,14 +1,14 @@
-# Aulora
+# Nivela
 
-> **O back-office do professor autônomo de idiomas:** alunos, aulas, planos e pagamentos em um só lugar.
+> **Cada aluno, um nível acima.** O back-office do professor autônomo de idiomas: alunos, aulas, planos e pagamentos em um só lugar, com a evolução de cada aluno à vista.
 
-![CI](https://github.com/yasmindematos/aulora/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/yasmindematos/nivela/actions/workflows/ci.yml/badge.svg)
 
-> ⚠️ **Projeto fictício de portfólio.** Aulora não é uma empresa real. Este repositório documenta um projeto de **Product Engineering de ponta a ponta**: da descoberta do problema ao deploy.
+> ⚠️ **Projeto fictício de portfólio.** Nivela não é uma empresa real. Este repositório documenta um projeto de **Product Engineering de ponta a ponta**: da descoberta do problema ao deploy.
 
 ## Por que este projeto existe
 
-Professores autônomos de idiomas gerenciam alunos, agenda e cobranças com planilhas, Google Agenda e WhatsApp, e perdem horas por semana com isso. O Aulora explora como um SaaS simples resolveria essa dor, e serve para eu praticar todas as etapas de construção de um produto.
+Professores autônomos de idiomas gerenciam alunos, agenda e cobranças com planilhas, Google Agenda e WhatsApp, e perdem horas por semana com isso. A Nivela explora como um SaaS simples resolveria essa dor, e serve para eu praticar todas as etapas de construção de um produto.
 
 ## O que tem aqui
 

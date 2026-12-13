@@ -45,8 +45,8 @@ export default function App() {
   return (
     <main className="container">
       <header>
-        <h1>Aulora</h1>
-        <p className="subtitle">Seus alunos, organizados.</p>
+        <h1>Nivela</h1>
+        <p className="subtitle">Cada aluno, um nível acima.</p>
       </header>
 
       <section className="card">

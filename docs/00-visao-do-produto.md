@@ -1,10 +1,18 @@
-# Visão do Produto: Aulora
+# Visão do Produto: Nivela
 
-> **Aviso:** Aulora é um produto **fictício**, criado como projeto de portfólio de Product Engineering. Empresas, usuários e números aqui são hipotéticos.
+> **Aviso:** Nivela é um produto **fictício**, criado como projeto de portfólio de Product Engineering. Empresas, usuários e números aqui são hipotéticos.
 
 ## Em uma frase
 
-**Aulora é o "back-office" do professor autônomo de idiomas:** alunos, agenda, planos de aula e cobrança em um só lugar, para que o professor passe menos tempo com planilhas e mais tempo ensinando.
+**Nivela é o "back-office" do professor autônomo de idiomas:** alunos, agenda, planos de aula e cobrança em um só lugar, para que o professor passe menos tempo com planilhas e mais tempo fazendo cada aluno evoluir.
+
+> *Slogan:* **Cada aluno, um nível acima.**
+
+## Por que "Nivela"
+
+O nome vem de **nível**. Professores de idiomas pensam a evolução do aluno em níveis (A1, A2, B1... até C2, no padrão europeu CEFR), e o produto usa esses mesmos níveis para organizar e mostrar o progresso. "Nivela" também sugere o verbo *nivelar*: elevar o patamar, tanto do aluno quanto da organização do professor.
+
+A ideia de **evolução** guia o produto: além de organizar a rotina, a Nivela deve deixar visível o quanto cada aluno avançou, algo que o professor hoje não consegue mostrar com uma planilha.
 
 ## O problema
 
@@ -31,8 +39,9 @@ Detalhes em [personas](01-discovery/personas.md).
 2. **Agenda que entende aulas:** registrar presença, falta e remarcação com um clique.
 3. **Planos de aula reaproveitáveis:** biblioteca de modelos ligada ao progresso de cada aluno.
 4. **Cobrança sem constrangimento:** saber quem deve, quanto, e enviar lembrete pronto.
+5. **Evolução visível** *(pós-MVP)*: linha do tempo do nível de cada aluno. Mostrar progresso ajuda o aluno a renovar o pacote, o que torna esta funcionalidade uma alavanca de retenção para o próprio professor.
 
-## O que Aulora **não** é (pelo menos no MVP)
+## O que a Nivela **não** é (pelo menos no MVP)
 
 - Não é uma plataforma de videochamada (o professor continua usando Meet/Zoom).
 - Não é um marketplace para encontrar alunos.

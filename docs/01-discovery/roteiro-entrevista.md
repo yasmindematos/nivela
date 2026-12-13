@@ -6,7 +6,7 @@
 ## Regras de ouro
 
 - Pergunte sobre o **passado** ("da última vez que..."), não sobre o futuro ("você usaria...?").
-- Não apresente a ideia do Aulora antes do fim. Você quer ouvir a rotina, não elogios.
+- Não apresente a ideia da Nivela antes do fim. Você quer ouvir a rotina, não elogios.
 - Anote frases exatas: elas viram citações no case do LinkedIn.
 
 ## Perguntas

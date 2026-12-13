@@ -1,4 +1,4 @@
-# PRD: Aulora MVP
+# PRD: Nivela MVP
 
 | | |
 |---|---|
@@ -13,7 +13,7 @@ Professores autônomos de idiomas gastam horas por semana organizando alunos, ag
 
 ## 2. Objetivo do MVP
 
-Provar que um professor com 5 a 30 alunos consegue **substituir a planilha** pelo Aulora para gerenciar alunos, aulas e pagamentos.
+Provar que um professor com 5 a 30 alunos consegue **substituir a planilha** pela Nivela para gerenciar alunos, aulas e pagamentos.
 
 **Critério de sucesso do MVP:** um professor de teste consegue, sem ajuda, cadastrar 5 alunos, registrar 1 semana de aulas e ver quem está com pagamento pendente em menos de 15 minutos.
 

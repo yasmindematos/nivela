@@ -37,7 +37,7 @@
 
 **Dores:** ainda se organiza bem na cabeça, mas quer parecer profissional e crescer.
 
-**Por que importa:** é o usuário do **plano Free**. Se Aulora o ajudar a crescer, ele vira cliente Pro quando passar de 5 alunos.
+**Por que importa:** é o usuário do **plano Free**. Se a Nivela o ajudar a crescer, ele vira cliente Pro quando passar de 5 alunos.
 
 ---
 

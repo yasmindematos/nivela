@@ -5,7 +5,7 @@
 
 ## Contexto
 
-Em um SaaS, vários clientes (tenants) usam o mesmo sistema. No Aulora, cada professor é um tenant e **nunca** pode ver dados de outro.
+Em um SaaS, vários clientes (tenants) usam o mesmo sistema. Na Nivela, cada professor é um tenant e **nunca** pode ver dados de outro.
 
 ## Opções consideradas
 

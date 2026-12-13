@@ -9,7 +9,7 @@ import os
 
 from sqlmodel import Session, SQLModel, create_engine
 
-DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./aulora.db")
+DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./nivela.db")
 
 # check_same_thread=False é necessário só para o SQLite funcionar com o FastAPI
 connect_args = {"check_same_thread": False} if DATABASE_URL.startswith("sqlite") else {}

@@ -5,7 +5,7 @@
 
 ## Contexto
 
-O Aulora é desenvolvido por uma pessoa, em 8 semanas, com poucos usuários previstos no início. Precisamos de uma arquitetura que permita entregar rápido e aprender.
+A Nivela é desenvolvida por uma pessoa, em 8 semanas, com poucos usuários previstos no início. Precisamos de uma arquitetura que permita entregar rápido e aprender.
 
 ## Opções consideradas
 

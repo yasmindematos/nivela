@@ -49,4 +49,4 @@ Estrutura sugerida:
 
 ## Seção "Projetos" do perfil
 
-Adicione o Aulora em **Perfil → Adicionar seção → Projetos**, com o link do GitHub e as competências: Product Management, Python, FastAPI, React, TypeScript, REST APIs.
+Adicione a Nivela em **Perfil → Adicionar seção → Projetos**, com o link do GitHub e as competências: Product Management, Python, FastAPI, React, TypeScript, REST APIs.

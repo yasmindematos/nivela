@@ -12,7 +12,7 @@
 
 ## Nosso posicionamento
 
-**Para** professores autônomos de idiomas **que** perdem tempo e dinheiro com organização manual, **Aulora é** um sistema de gestão simples **que** conecta alunos, aulas, planos e pagamentos. **Diferente de** planilhas e agendas genéricas, **Aulora** entende o modelo de pacote de aulas e o progresso de cada aluno.
+**Para** professores autônomos de idiomas **que** perdem tempo e dinheiro com organização manual, **Nivela é** um sistema de gestão simples **que** conecta alunos, aulas, planos e pagamentos. **Diferente de** planilhas e agendas genéricas, a **Nivela** entende o modelo de pacote de aulas e o progresso de cada aluno.
 
 ## Como preencher com concorrentes reais
 

@@ -4,7 +4,7 @@
 
 > **Aulas registradas por semana por professor ativo**
 
-Por quê: se o professor registra aulas no Aulora, ele largou a planilha. Essa métrica captura o valor central (organização) e cresce junto com o número de alunos (o que leva ao plano pago).
+Por quê: se o professor registra aulas na Nivela, ele largou a planilha. Essa métrica captura o valor central (organização) e cresce junto com o número de alunos (o que leva ao plano pago).
 
 ## Funil (framework AARRR)
 
@@ -18,7 +18,7 @@ Por quê: se o professor registra aulas no Aulora, ele largou a planilha. Essa m
 
 ## Evento de ativação ("momento aha")
 
-Professor cadastra **3 alunos** e registra **1 aula** em até 7 dias. Hipótese: quem chega aqui percebe que o Aulora substitui a planilha.
+Professor cadastra **3 alunos** e registra **1 aula** em até 7 dias. Hipótese: quem chega aqui percebe que a Nivela substitui a planilha.
 
 ## Plano de eventos (tracking)
 
