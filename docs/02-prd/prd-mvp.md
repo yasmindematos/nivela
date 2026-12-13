@@ -90,7 +90,7 @@ Priorização no método **MoSCoW**: Must (obrigatório), Should (importante), C
 |---|---|
 | Segurança | Senhas com hash (bcrypt); isolamento de dados por professor; HTTPS em produção |
 | Desempenho | Páginas principais respondem em < 500 ms com 100 alunos |
-| Acessibilidade | Contraste AA, navegação por teclado nos formulários |
+| Acessibilidade | WCAG 2.2 nível AA: contraste, teclado, leitor de tela e alvos de 44 px ([checklist](../08-design/acessibilidade.md)) |
 | Privacidade (LGPD) | Professor pode exportar e excluir seus dados |
 | Qualidade | Testes automatizados no backend rodando no CI a cada push |
 

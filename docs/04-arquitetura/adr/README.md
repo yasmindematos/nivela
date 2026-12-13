@@ -8,6 +8,7 @@ Um ADR registra **uma decisão técnica importante**: o contexto, as opções co
 | [0002](0002-react-fastapi.md) | React + FastAPI como stack | Aceita |
 | [0003](0003-sqlite-dev-postgres-prod.md) | SQLite em desenvolvimento, Postgres em produção | Aceita |
 | [0004](0004-multi-tenancy-teacher-id.md) | Multi-tenancy com coluna `teacher_id` | Aceita |
+| [0005](0005-design-tokens-css.md) | Design tokens em CSS puro (custom properties) | Aceita |
 
 ## Modelo para novos ADRs
 

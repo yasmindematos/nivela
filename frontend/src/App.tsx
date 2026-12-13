@@ -10,6 +10,7 @@ export default function App() {
   const [error, setError] = useState<string | null>(null)
 
   const [name, setName] = useState('')
+  const [nameError, setNameError] = useState<string | null>(null)
   const [language, setLanguage] = useState('')
   const [level, setLevel] = useState<CefrLevel | ''>('')
 
@@ -23,7 +24,11 @@ export default function App() {
 
   async function handleSubmit(event: FormEvent) {
     event.preventDefault() // impede o navegador de recarregar a página
-    if (!name.trim()) return
+    if (!name.trim()) {
+      // Erro em texto, junto do campo (WCAG 3.3.1), em vez de recusar em silêncio
+      setNameError('Informe o nome do aluno.')
+      return
+    }
     try {
       const created = await createStudent({
         name: name.trim(),
@@ -34,6 +39,7 @@ export default function App() {
         [...current, created].sort((a, b) => a.name.localeCompare(b.name)),
       )
       setName('')
+      setNameError(null)
       setLanguage('')
       setLevel('')
       setError(null)
@@ -51,22 +57,41 @@ export default function App() {
 
       <section className="card">
         <h2>Novo aluno</h2>
-        <form onSubmit={handleSubmit} className="form">
-          <label>
-            Nome *
-            <input value={name} onChange={(e) => setName(e.target.value)} required />
-          </label>
-          <label>
-            Idioma
+        <form onSubmit={handleSubmit} className="form" noValidate>
+          <div className="field">
+            <label htmlFor="student-name">Nome (obrigatório)</label>
             <input
+              id="student-name"
+              value={name}
+              onChange={(e) => {
+                setName(e.target.value)
+                setNameError(null)
+              }}
+              aria-invalid={nameError ? true : undefined}
+              aria-describedby={nameError ? 'student-name-error' : undefined}
+            />
+            {nameError && (
+              <p id="student-name-error" className="field-error">
+                {nameError}
+              </p>
+            )}
+          </div>
+          <div className="field">
+            <label htmlFor="student-language">Idioma</label>
+            <input
+              id="student-language"
               value={language}
               onChange={(e) => setLanguage(e.target.value)}
-              placeholder="Inglês"
+              placeholder="Ex.: Inglês"
             />
-          </label>
-          <label>
-            Nível
-            <select value={level} onChange={(e) => setLevel(e.target.value as CefrLevel | '')}>
+          </div>
+          <div className="field">
+            <label htmlFor="student-level">Nível</label>
+            <select
+              id="student-level"
+              value={level}
+              onChange={(e) => setLevel(e.target.value as CefrLevel | '')}
+            >
               <option value="">Não informado</option>
               {LEVELS.map((l) => (
                 <option key={l} value={l}>
@@ -74,8 +99,10 @@ export default function App() {
                 </option>
               ))}
             </select>
-          </label>
-          <button type="submit">Cadastrar</button>
+          </div>
+          <button type="submit" className="btn btn-primary">
+            Salvar aluno
+          </button>
         </form>
       </section>
 
@@ -83,24 +110,27 @@ export default function App() {
         <h2>Alunos ({students.length})</h2>
         {error && <p role="alert" className="error">{error}</p>}
         {loading ? (
-          <p>Carregando...</p>
+          <p role="status">Carregando alunos…</p>
         ) : students.length === 0 ? (
           <p className="empty">Nenhum aluno ainda. Cadastre o primeiro acima.</p>
         ) : (
           <table>
             <thead>
               <tr>
-                <th>Nome</th>
-                <th>Idioma</th>
-                <th>Nível</th>
+                <th scope="col">Nome</th>
+                <th scope="col">Idioma</th>
+                <th scope="col">Nível</th>
               </tr>
             </thead>
             <tbody>
               {students.map((s) => (
                 <tr key={s.id}>
-                  <td>{s.name}</td>
+                  <th scope="row">{s.name}</th>
                   <td>{s.language ?? '—'}</td>
-                  <td>{s.level ?? '—'}</td>
+                  <td>
+                    {/* Selo de nível: a cor escurece conforme o aluno avança */}
+                    {s.level ? <span className={`level level-${s.level}`}>{s.level}</span> : '—'}
+                  </td>
                 </tr>
               ))}
             </tbody>

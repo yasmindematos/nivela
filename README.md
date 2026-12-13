@@ -18,6 +18,7 @@ Professores autônomos de idiomas gerenciam alunos, agenda e cobranças com plan
 | 🔍 Descoberta | [Personas](docs/01-discovery/personas.md) · [Alternativas](docs/01-discovery/concorrentes.md) · [Roteiro de entrevista](docs/01-discovery/roteiro-entrevista.md) |
 | 📋 Definição | [PRD do MVP](docs/02-prd/prd-mvp.md) |
 | 🧪 Protótipo | [Protótipo clicável das 6 telas do MVP](docs/07-prototipo.md) |
+| 🎨 Design | [UX, cores, design system e acessibilidade (WCAG 2.2 AA)](docs/08-design/README.md) |
 | 📈 Métricas | [North Star, funil e eventos](docs/03-metricas.md) |
 | 🏗️ Arquitetura | [Visão geral](docs/04-arquitetura/arquitetura.md) · [Modelo de dados](docs/04-arquitetura/modelo-de-dados.md) · [ADRs](docs/04-arquitetura/adr/README.md) |
 | 🗺️ Roadmap | [8 semanas](docs/05-roadmap.md) |
