@@ -17,7 +17,7 @@ Ritmo sugerido: 6 a 10 horas por semana.
 
 ## Como trabalhar cada semana
 
-1. **Segunda:** releia a user story no [PRD](02-prd/prd-mvp.md). Crie uma *issue* no GitHub para ela.
+1. **Segunda:** releia a user story no [PRD](02-prd/prd-mvp.md) e abra a tela correspondente no [protótipo](07-prototipo.md). Crie uma *issue* no GitHub para ela.
 2. **Durante a semana:** crie uma *branch* (`feat/nome-da-feature`), programe em pequenos commits.
 3. **Teste:** escreva pelo menos um teste por endpoint novo.
 4. **Sexta:** abra um *Pull Request* para você mesma, revise e faça o merge.

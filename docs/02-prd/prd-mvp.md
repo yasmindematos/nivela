@@ -6,6 +6,7 @@
 | **Responsável** | Yasmin de Matos (Product Engineer) |
 | **Última atualização** | 2026-12-13 |
 | **Prazo alvo** | 8 semanas |
+| **Protótipo** | [Telas clicáveis do MVP](../07-prototipo.md) |
 
 ## 1. Contexto e problema
 
