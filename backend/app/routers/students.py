@@ -10,7 +10,8 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from sqlmodel import Session, select
 
 from app.database import get_session
-from app.models import Student, StudentCreate, StudentPublic
+from app.models import Lesson, LessonStatus, LessonWithStudent, Student, StudentCreate, StudentPublic
+from app.queries import lessons_with_student
 
 router = APIRouter(prefix="/students", tags=["students"])
 
@@ -43,3 +44,19 @@ def get_student(student_id: int, session: SessionDep):
     if student is None:
         raise HTTPException(status_code=404, detail="Aluno não encontrado")
     return student
+
+
+@router.get("/{student_id}/diary", response_model=list[LessonWithStudent])
+def student_diary(student_id: int, session: SessionDep):
+    """Diário do aluno: as aulas já fechadas, da mais recente para a mais antiga (US-14).
+
+    Faltas e remarcações também aparecem, para o histórico ficar completo.
+    """
+    if session.get(Student, student_id) is None:
+        raise HTTPException(status_code=404, detail="Aluno não encontrado")
+    return lessons_with_student(
+        session,
+        Lesson.student_id == student_id,
+        Lesson.status != LessonStatus.SCHEDULED,
+        newest_first=True,
+    )

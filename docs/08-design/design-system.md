@@ -141,6 +141,9 @@ Rótulo visível ("Buscar aluno"), ícone de lupa decorativo, e o número de res
 | Realizada | `--color-success-bg` / `--color-success-text` | Visto |
 | Falta | `--color-danger-bg` / `--color-danger-text` | X |
 | Remarcada | `--color-warning-bg` / `--color-warning-text` | Setas em círculo |
+| Para fechar | `--color-warning-bg` / `--color-warning-text` | Círculo com ! |
+
+*Para fechar* é calculado na tela (aula agendada que já terminou), não vem do banco. Divide a cor com *Remarcada* porque os dois pedem atenção; o ícone e o texto os separam.
 
 Quando o status pode ser trocado, o chip vira um **chip-seletor**: um `<select>` nativo com a aparência do chip, seta visível, 44 px de altura e `aria-label` com o contexto ("Status da aula de Ana Souza às 14:00").
 

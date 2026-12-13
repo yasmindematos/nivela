@@ -89,6 +89,9 @@ São os nomes que o código usa. Eles dizem **para que** a cor serve, não **qua
    | Realizada | Sucesso | Visto (✓) |
    | Falta | Erro | X |
    | Remarcada | Atenção | Setas em círculo |
+   | Para fechar | Atenção | Círculo com ! |
+
+   *Para fechar* não é um status salvo no banco: é uma aula *agendada* cujo horário já terminou. A tela calcula e destaca, porque é uma pendência ([PRD do dia a dia](../02-prd/prd-dia-a-dia.md)).
 
 4. **Pendente é atenção, não erro.** Vermelho só para falha, erro de campo e falta.
 5. **Texto nunca mais claro que `--color-text-muted`** (neutral-500).

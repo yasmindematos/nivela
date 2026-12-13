@@ -31,10 +31,13 @@ erDiagram
         int id PK
         int teacher_id FK
         int student_id FK
-        datetime starts_at
+        datetime starts_at "hora local, sem fuso"
         int duration_minutes
         string status "scheduled|done|missed|rescheduled"
-        string notes "conteúdo dado"
+        string content "o que trabalhamos"
+        string homework "dever de casa"
+        string private_note "só a professora vê"
+        datetime closed_at "quando foi fechada"
     }
     PAYMENT {
         int id PK
@@ -52,6 +55,7 @@ erDiagram
 - **Arquivar em vez de apagar alunos** (`archived`): preserva histórico de aulas e pagamentos.
 - **`reference_month`** no pagamento: resolve a pergunta "quem não pagou este mês?" com uma consulta simples.
 - **Valores em `decimal`**, nunca `float`: dinheiro não pode ter erro de arredondamento.
+- **Diário de aula na própria `LESSON`** (`content`, `homework`, `private_note`, `closed_at`): uma aula tem no máximo um registro. Horário local, sem fuso. Ver [ADR-0006](adr/0006-diario-na-tabela-de-aulas.md).
 
 ## Status atual
 
@@ -59,5 +63,5 @@ erDiagram
 |---|---|---|
 | STUDENT | ✅ (sem `teacher_id` ainda) | 1 |
 | TEACHER | ⬜ | 3 |
-| LESSON | ⬜ | 4 |
+| LESSON | ✅ com o diário (sem `teacher_id` ainda) | 4 |
 | PAYMENT | ⬜ | 5 |

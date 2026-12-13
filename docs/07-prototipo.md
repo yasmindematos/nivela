@@ -2,7 +2,7 @@
 
 > **[Abrir o protótipo clicável](https://claude.ai/artifact/CvrD1XiSCCSvRdUfAQmGPP)**: abra a tela **1 · Entrar** em *Play* e clique em **Entrar**. O menu lateral leva às outras telas.
 >
-> Esta é a **versão 2**, refeita depois da [revisão de UX, cores e acessibilidade](08-design/README.md). O que mudou está em [Versão 2](#versão-2-revisão-de-ux-cores-e-acessibilidade).
+> Esta é a **versão 3**, focada no [dia a dia do professor](02-prd/prd-dia-a-dia.md): a tela inicial virou **Meu dia**, fechar uma aula virou registro de diário e as mensagens para o aluno saem prontas. O que mudou está em [Versão 3](#versão-3-o-dia-a-dia-do-professor). A [Versão 2](#versão-2-revisão-de-ux-cores-e-acessibilidade) trouxe a revisão de UX, cores e acessibilidade.
 
 ## Por que prototipar antes de programar
 
@@ -10,7 +10,7 @@ O código da Nivela é construído uma semana por vez ([roadmap](05-roadmap.md))
 
 O protótipo serve para três coisas:
 
-1. **Validar o fluxo inteiro agora.** Dá para percorrer o critério de sucesso do [PRD](02-prd/prd-mvp.md) (cadastrar alunos, registrar a semana de aulas, ver quem está pendente) antes de existir backend para isso.
+1. **Validar o fluxo inteiro agora.** Dá para percorrer o critério de sucesso do [PRD](02-prd/prd-mvp.md) (cadastrar alunos, fechar as aulas da semana com registro, ver quem está pendente) antes de existir backend para isso.
 2. **Testar com professores.** É um roteiro pronto para o teste de usabilidade descrito abaixo.
 3. **Guiar a construção.** Cada semana do roadmap tem uma tela de referência.
 
@@ -20,20 +20,21 @@ O protótipo serve para três coisas:
 |---|---|---|---|
 | 0 · Design system | Ver a paleta, os status, os selos de nível, a tipografia e os componentes | (todas) | 6 |
 | 1 · Entrar | Alternar entre entrar e criar conta; mostrar ou ocultar a senha | US-01, US-02 | 3 |
-| 2 · Painel | Ver as aulas de hoje, o total recebido no mês e os alunos pendentes; marcar a aula como realizada ali mesmo | US-06, US-09 | 6 |
+| 2 · Meu dia | Ver a próxima aula com "onde vocês pararam"; fechar uma aula (realizada, falta ou remarcada) com conteúdo, dever e nota só sua; desfazer; gerar o lembrete e o resumo para o WhatsApp; ver pendências de aulas e de pagamentos | US-06, US-09, US-11 a US-16 | 4, 6 e 7 |
 | 3 · Alunos | Buscar por nome (com ou sem acento), cadastrar, arquivar e reativar, mostrar arquivados; desfazer a última ação | US-03, US-04 | 1 e 2 |
-| 4 · Ficha do aluno | Ver dados, pagamentos e histórico de aulas; anotar o conteúdo da próxima aula | US-10 | 7 |
+| 4 · Ficha e diário do aluno | Ver dados, pagamentos e o diário de aulas (conteúdo, dever e nota só sua); gerar o lembrete e o resumo da última aula | US-14, US-15, US-16 | 7 |
 | 5 · Aulas da semana | Mudar o status de cada aula e registrar uma aula nova | US-05, US-06 | 4 |
 | 6 · Pagamentos | Registrar o pagamento de um aluno pendente, ver o total recalculado e desfazer | US-07, US-08 | 5 |
 
 ## Decisões de design
 
 - **Mesma identidade do app.** O protótipo usa os mesmos tokens do frontend (`frontend/src/styles/tokens.css`): índigo `#4b3fd1` só para ação e seleção, fundo `#f6f6f9`, texto `#1f1d2b`. A paleta inteira e o porquê de cada cor estão em [Cores](08-design/cores.md).
-- **Status nunca só por cor.** Cada status de aula tem cor, ícone e texto: *Agendada* (cinza, relógio), *Realizada* (verde, visto), *Falta* (vermelho, X), *Remarcada* (âmbar, setas). Quem não distingue cores ainda lê o status.
+- **Status nunca só por cor.** Cada status de aula tem cor, ícone e texto: *Agendada* (cinza, relógio), *Realizada* (verde, visto), *Falta* (vermelho, X), *Remarcada* (âmbar, setas) e, desde a versão 3, *Para fechar* (âmbar, círculo com !). Quem não distingue cores ainda lê o status.
 - **Pendência como o PRD define.** Pendente é o aluno ativo sem pagamento registrado no mês. A tela mostra essa regra por escrito, abaixo do título.
 - **Sugestão de valor.** Ao registrar um pagamento, o valor vem preenchido com o do último pagamento do aluno. Assim a professora não digita o mesmo número todo mês, sem que a Nivela precise de um campo de mensalidade (os modelos de cobrança variam; ver riscos no PRD).
 - **Acessibilidade (meta WCAG 2.2 AA).** Os campos de formulário, a busca incluída, têm rótulo visível; os seletores de status têm rótulo para leitores de tela. Botões, seletores e itens do menu têm pelo menos 44 px de altura. Todos os textos passam no contraste mínimo de 4,5:1, e as bordas de campo passam no de 3:1. As telas com menu têm o link "Pular para o conteúdo", e os avisos são anunciados por leitores de tela. O checklist completo está em [Acessibilidade](08-design/acessibilidade.md).
-- **Dados coerentes entre telas.** A professora é a Camila, a [persona principal](01-discovery/personas.md), com 12 alunos ativos. O Painel e Pagamentos mostram os mesmos números: R$ 2.680 recebidos, 9 alunos pagaram e 3 estão pendentes.
+- **Dados coerentes entre telas.** A professora é a Camila, a [persona principal](01-discovery/personas.md), com 12 alunos ativos. Meu dia e Pagamentos mostram os mesmos números: R$ 2.680 recebidos, 9 alunos pagaram e 3 estão pendentes. O "onde vocês pararam" da Ana, em Meu dia, é a última entrada do diário na ficha dela.
+- **Agora são 12:00 de segunda, 14/12.** O protótipo usa o mesmo relógio parado dos testes do backend. Por isso a aula das 10:00 da Gabriela já terminou e aparece *Para fechar*, e a próxima aula é a da Ana, às 14:00.
 
 ## O que o protótipo revelou para o código
 
@@ -43,7 +44,7 @@ Desenhar as telas antes mostrou ajustes que valem para o app real:
 |---|---|
 | A borda dos campos (`#e3e1ea`) tinha contraste baixo demais com o fundo branco (1,3:1). Agora é o token `--color-border-field` (`#8a8799`, 3,5:1) | ✅ Aplicada no app na [revisão de design](08-design/README.md) |
 | A lista de pendentes precisa da data e do valor do último pagamento de cada aluno: é uma consulta com agregação | Semana 5 |
-| O Painel destaca a próxima aula do dia, então a API de aulas precisa ordenar por horário e filtrar por data | Semanas 4 e 6 |
+| Meu dia destaca a próxima aula do dia, então a API de aulas precisa ordenar por horário e filtrar por data | ✅ `GET /lessons` e `GET /my-day` |
 | Arquivar precisa de mensagem de confirmação ("o histórico continua salvo") e de **Desfazer**, senão a professora acha que perdeu os dados | Semana 2 |
 | A busca de alunos deve ignorar acentos ("joao" encontra "João") | Semana 2 |
 
@@ -63,15 +64,37 @@ A primeira versão passou por uma avaliação heurística (as 10 heurísticas de
 | Campos com fonte de 16 px | Abaixo disso o iPhone dá zoom ao tocar no campo | [Design system](08-design/design-system.md) |
 | Nova prancheta **0 · Design system** | Uma referência visual dos tokens e componentes para quem programa | [Design system](08-design/design-system.md) |
 
+## Versão 3: o dia a dia do professor
+
+A pergunta desta versão foi: o que faz a professora abrir a Nivela **todo dia**, e não só no fim do mês? A resposta, com o raciocínio completo, está no [PRD do dia a dia](02-prd/prd-dia-a-dia.md): a Nivela precisa estar presente **antes** da aula (lembrar onde parou), **depois** (registrar em segundos) e **entre** as aulas (falar com o aluno). No protótipo, isso virou:
+
+| Mudança | Por quê | Detalhe |
+|---|---|---|
+| **Painel** virou **Meu dia**, também no menu de todas as telas | O nome diz o que a tela responde: "o que eu tenho hoje?" | [PRD, E5](02-prd/prd-dia-a-dia.md#e5-meu-dia) |
+| Cartão **Próxima aula** com "Onde vocês pararam": o que trabalharam, o dever e a nota só sua da última aula | Antes, a professora abria o caderno ou o WhatsApp para lembrar. Agora o contexto está na primeira tela | US-11 |
+| **Fechar aula** no lugar de "Marcar realizada": status (Realizada, Falta, Remarcada), o que trabalharam, dever e nota só sua, na mesma tela | Fechar a aula já é o registro do diário. Uma ação em vez de duas | US-13, [ADR-0006](04-arquitetura/adr/0006-diario-na-tabela-de-aulas.md) |
+| Chips com os assuntos já usados com o aluno ("+ Present perfect") | Toque em vez de digitação, para caber nos 5 minutos entre aulas | US-13 |
+| Em *Falta* e *Remarcada*, o formulário esconde conteúdo e dever | Aula que não aconteceu não tem conteúdo. Menos campos, menos dúvida | US-13 |
+| Status novo **Para fechar** (âmbar, ícone de alerta) | Aula que já terminou e continua agendada é uma pendência, não uma aula futura | US-12 |
+| Coluna **Pendências**: aulas para fechar e pagamentos do mês | O que precisa de ação fica junto, separado do que é só informação | US-12 |
+| **Enviar resumo** no aviso depois de salvar, e **Lembrete no WhatsApp** na próxima aula | A mensagem sai pronta e editável. A nota só sua nunca entra nela, e a tela diz isso | US-15, US-16, [ADR-0007](04-arquitetura/adr/0007-mensagens-por-link-do-whatsapp.md) |
+| A ficha do aluno ganhou o **Diário de aulas** | O histórico mostra conteúdo, dever e nota só sua separados, com a nota em uma caixa tracejada com cadeado | US-14 |
+| "Anotar o conteúdo da próxima aula" saiu da ficha | O registro acontece ao fechar a aula, não antes. Planejar aulas ficou para o backlog | [Roadmap](05-roadmap.md) |
+
+### Como o protótipo simula o WhatsApp
+
+No app real, **Abrir no WhatsApp** abre um link `wa.me` com o texto pronto, e a professora revisa e envia do próprio número ([ADR-0007](04-arquitetura/adr/0007-mensagens-por-link-do-whatsapp.md)). O protótipo não abre o WhatsApp: ele mostra um aviso explicando o que aconteceria, para que ninguém envie uma mensagem de verdade durante um teste.
+
 ## Teste de usabilidade com o protótipo
 
-Junto com o [roteiro de entrevista](01-discovery/roteiro-entrevista.md), peça para um professor fazer, sem ajuda, três tarefas:
+Junto com o [roteiro de entrevista](01-discovery/roteiro-entrevista.md), peça para um professor fazer, sem ajuda, quatro tarefas:
 
 1. Cadastrar uma aluna nova chamada Paula, de inglês, nível A2.
-2. Marcar a aula das 14:00 de hoje como realizada.
-3. Descobrir quem ainda não pagou dezembro e registrar o pagamento do Felipe.
+2. Fechar a aula das 10:00 de hoje (Gabriela) como realizada, anotando o que trabalharam e o dever, e enviar o resumo para ela.
+3. Antes da aula das 14:00, descobrir qual foi o dever de casa da Ana.
+4. Descobrir quem ainda não pagou dezembro e registrar o pagamento do Felipe.
 
-Anote onde a pessoa hesita ou erra. Cada hesitação é uma pergunta para o próximo ajuste de tela.
+Anote onde a pessoa hesita ou erra. Cada hesitação é uma pergunta para o próximo ajuste de tela. Na tarefa 2, cronometre: a meta da [US-13](02-prd/prd-dia-a-dia.md) é fechar a aula em até 30 segundos.
 
 ## Limitações
 
@@ -79,5 +102,7 @@ Anote onde a pessoa hesita ou erra. Cada hesitação é uma pergunta para o pró
 - Clicar em qualquer aluno abre a ficha da Ana Souza, que serve de modelo para todas.
 - Os botões **Editar** e **Arquivar** da ficha são só visuais. Arquivar funciona na lista de alunos.
 - **Desfazer** volta só a última ação.
+- Os chips de assunto e o "onde vocês pararam" usam dados fixos de exemplo. A aula fechada em Meu dia não aparece no diário da ficha, porque cada tela do protótipo guarda o próprio estado.
+- **Abrir no WhatsApp** e **Copiar texto** só mostram um aviso.
 - A navegação inferior para celular e o checklist de primeiros passos estão decididos em [UX](08-design/ux.md), mas ainda não aparecem no protótipo.
 - Os dados são fictícios.

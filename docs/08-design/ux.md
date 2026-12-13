@@ -13,8 +13,8 @@ Avaliamos o protótipo v1 com duas lentes:
 
 | Momento | O que ela precisa | Onde, na Nivela | Contexto de uso |
 |---|---|---|---|
-| 7h50, antes da 1ª aula | Saber quem vem hoje | Painel | Celular, café na mão |
-| 9h00, entre duas aulas | Marcar a aula como realizada e anotar o conteúdo | Painel ou Aulas, depois a Ficha | Celular, 5 a 10 minutos livres |
+| 7h50, antes da 1ª aula | Saber quem vem hoje e onde parou com cada aluno | Meu dia | Celular, café na mão |
+| 9h00, entre duas aulas | Fechar a aula: status, conteúdo e dever | Meu dia → **Fechar aula** | Celular, 5 a 10 minutos livres |
 | Aluno cancela pelo WhatsApp | Marcar *remarcada* ou *falta* | Aulas | Celular, no meio de outra conversa |
 | Domingo à noite | Planejar a semana | Aulas e Ficha | Computador, com calma |
 | Começo do mês | Ver quem não pagou e registrar o que entrou | Pagamentos | Computador ou celular |
@@ -52,6 +52,14 @@ Os achados de severidade 3 entram no roadmap antes do deploy (semana 8). Os de s
 
 O conteúdo da aula continua opcional: obrigar a anotar na hora atrasaria a professora entre duas aulas.
 
+**v3 (o dia a dia):** o painel virou **Meu dia** e fechar a aula virou um painel só, com status, o que trabalhamos, dever e uma nota privada. Depois de salvar, o aviso oferece **Enviar resumo** e **Desfazer**. O motivo está em [A Nivela no dia a dia](../02-prd/prd-dia-a-dia.md).
+
+| | v2 | v3 |
+|---|---|---|
+| Passos | Painel → Marcar realizada → Anotar conteúdo (na Ficha) | Meu dia → **Fechar aula** → Salvar |
+| Telas | 1 ou 2 | 1 |
+| Registra o dever? | Não | Sim, e ele volta como "onde vocês pararam" na próxima aula |
+
 ### Cobrar pendentes
 
 - **Pendente usa âmbar (atenção), não vermelho (erro).** Atraso de pagamento é normal na vida de professor autônomo; o vermelho comunicaria um problema grave e deixaria a tela ansiosa. Vermelho fica para falhas e faltas.
@@ -60,13 +68,14 @@ O conteúdo da aula continua opcional: obrigar a anotar na hora atrasaria a prof
 
 ### Primeiro acesso (onboarding)
 
-O [evento de ativação](../03-metricas.md) é: cadastrar 3 alunos **e** 1 aula em até 7 dias. O painel vazio deve levar a professora direto até ele:
+O [evento de ativação](../03-metricas.md#evento-de-ativação-momento-aha) é: cadastrar 3 alunos **e** fechar 1 aula com registro em até 7 dias. O Meu dia vazio deve levar a professora direto até ele:
 
 ```
-Primeiros passos                                 1 de 3
+Primeiros passos                                 1 de 4
 ✓ Crie sua conta
 ○ Cadastre 3 alunos           [Cadastrar aluno]
-○ Registre sua primeira aula  [Registrar aula]
+○ Agende sua primeira aula    [Agendar aula]
+○ Feche a aula com o que vocês trabalharam
 ```
 
 - Cada item tem um botão que leva à ação, não só um texto.
@@ -78,7 +87,7 @@ Implementação: semana 6, junto do Dashboard.
 
 ### Celular primeiro para as tarefas curtas
 
-- Abaixo de 640 px, o menu lateral vira uma **barra inferior** com 4 itens (Painel, Alunos, Aulas, Pagamentos), ao alcance do polegar.
+- Abaixo de 640 px, o menu lateral vira uma **barra inferior** com 4 itens (Meu dia, Alunos, Aulas, Pagamentos), ao alcance do polegar.
 - A barra inferior não pode cobrir o campo em foco (WCAG 2.4.11): o conteúdo ganha `scroll-padding-bottom` da altura da barra.
 - Tabelas rolam na horizontal dentro do próprio card; a página nunca rola para o lado.
 - Alvos de toque têm 44 × 44 px no mínimo.

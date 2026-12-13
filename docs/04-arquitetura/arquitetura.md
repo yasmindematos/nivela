@@ -30,11 +30,20 @@ backend/
 ├── app/
 │   ├── main.py          # cria o app FastAPI e registra as rotas
 │   ├── database.py      # conexão com o banco
-│   ├── models.py        # tabelas (SQLModel)
+│   ├── clock.py         # o "agora" da API, trocado por uma data fixa nos testes
+│   ├── models.py        # tabelas e esquemas (SQLModel)
+│   ├── queries.py       # consultas de aulas usadas por mais de uma rota
+│   ├── messages.py      # mensagens prontas e link do WhatsApp (funções puras)
 │   └── routers/
-│       └── students.py  # rotas /students
+│       ├── students.py  # rotas /students e /students/{id}/diary
+│       ├── lessons.py   # rotas /lessons: agendar, fechar, reabrir, mensagem
+│       └── my_day.py    # rota /my-day
 └── tests/
-    └── test_students.py
+    ├── conftest.py      # banco em memória, relógio parado e atalhos
+    ├── test_students.py
+    ├── test_lessons.py
+    ├── test_my_day.py
+    └── test_messages.py
 ```
 
 Cada **router** agrupa as rotas de um recurso (alunos, aulas, pagamentos). Conforme o projeto crescer, a lógica de negócio sai dos routers para uma pasta `services/`.

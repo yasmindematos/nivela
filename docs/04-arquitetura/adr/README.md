@@ -9,6 +9,8 @@ Um ADR registra **uma decisão técnica importante**: o contexto, as opções co
 | [0003](0003-sqlite-dev-postgres-prod.md) | SQLite em desenvolvimento, Postgres em produção | Aceita |
 | [0004](0004-multi-tenancy-teacher-id.md) | Multi-tenancy com coluna `teacher_id` | Aceita |
 | [0005](0005-design-tokens-css.md) | Design tokens em CSS puro (custom properties) | Aceita |
+| [0006](0006-diario-na-tabela-de-aulas.md) | Diário de aula em colunas da tabela de aulas, com horário local | Aceita |
+| [0007](0007-mensagens-por-link-do-whatsapp.md) | Mensagens prontas por link do WhatsApp (`wa.me`), sem integração | Aceita |
 
 ## Modelo para novos ADRs
 

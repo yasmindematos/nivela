@@ -7,6 +7,7 @@
 | **Última atualização** | 2026-12-13 |
 | **Prazo alvo** | 8 semanas |
 | **Protótipo** | [Telas clicáveis do MVP](../07-prototipo.md) |
+| **Complemento** | [A Nivela no dia a dia](prd-dia-a-dia.md): Meu dia, diário de aula e mensagens prontas |
 
 ## 1. Contexto e problema
 
@@ -28,8 +29,11 @@ Provar que um professor com 5 a 30 alunos consegue **substituir a planilha** pel
 | E2 | Gestão de alunos | Must |
 | E3 | Registro de aulas (agenda simples) | Must |
 | E4 | Controle de pagamentos | Must |
-| E5 | Painel inicial (dashboard) | Should |
-| E6 | Planos de aula vinculados ao aluno | Could |
+| E5 | Meu dia: próxima aula com contexto e pendências ([detalhes](prd-dia-a-dia.md#e5-meu-dia)) | Must |
+| E6 | Diário de aula: fechar a aula e ver o histórico do aluno ([detalhes](prd-dia-a-dia.md#e6-diário-de-aula)) | Should |
+| E7 | Mensagens prontas para o WhatsApp ([detalhes](prd-dia-a-dia.md#e7-mensagens-prontas)) | Should |
+
+E5, E6 e E7 foram revistos em 2026-12-13 para a Nivela fazer parte do dia a dia da professora, e não só do administrativo da semana. O motivo e a priorização estão em [A Nivela no dia a dia](prd-dia-a-dia.md).
 
 Priorização no método **MoSCoW**: Must (obrigatório), Should (importante), Could (desejável), Won't (fora agora).
 
@@ -39,6 +43,7 @@ Priorização no método **MoSCoW**: Must (obrigatório), Should (importante), C
 - Portal do aluno
 - Integração com Google Agenda
 - App mobile nativo
+- Escolas com vários professores (hipótese no [backlog](../05-roadmap.md#backlog-v2-depois-do-mvp))
 
 ## 4. User stories e critérios de aceite
 
@@ -76,13 +81,19 @@ Priorização no método **MoSCoW**: Must (obrigatório), Should (importante), C
 **US-08:** Como professor, quero ver quais alunos estão com pagamento pendente no mês.
 - [ ] Pendente = aluno ativo sem pagamento registrado no mês corrente
 
-### E5: Dashboard
+### E5: Meu dia
 
 **US-09:** Como professor, quero ver ao entrar: aulas de hoje, total recebido no mês e alunos pendentes.
 
-### E6: Planos de aula
+Ampliada pelas US-11 (próxima aula com contexto) e US-12 (pendências do dia), em [A Nivela no dia a dia](prd-dia-a-dia.md#e5-meu-dia).
 
-**US-10:** Como professor, quero anotar o conteúdo dado em cada aula, para consultar o histórico do aluno.
+### E6: Diário de aula
+
+~~**US-10:** Como professor, quero anotar o conteúdo dado em cada aula, para consultar o histórico do aluno.~~ Substituída pelas US-13 (fechar a aula em um só lugar) e US-14 (diário do aluno), em [A Nivela no dia a dia](prd-dia-a-dia.md#e6-diário-de-aula).
+
+### E7: Mensagens prontas
+
+US-15 (lembrete de aula), US-16 (resumo da aula) e US-17 (lembrete de pagamento), em [A Nivela no dia a dia](prd-dia-a-dia.md#e7-mensagens-prontas).
 
 ## 5. Requisitos não funcionais
 
