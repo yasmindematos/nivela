@@ -80,4 +80,4 @@ pytest
 ## Autora
 
 **Yasmin de Matos** · Product Engineer em formação
-[LinkedIn](https://www.linkedin.com/in/SEU-PERFIL) · [GitHub](https://github.com/yasmindematos)
+[LinkedIn](https://www.linkedin.com/in/yasmindematos/) · [GitHub](https://github.com/yasmindematos)
