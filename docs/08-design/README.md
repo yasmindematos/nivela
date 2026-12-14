@@ -17,10 +17,11 @@ Cada decisão de interface deve passar por estes cinco princípios. Quando dois 
 | Documento | O que tem |
 |---|---|
 | [Revisão de UX](ux.md) | Avaliação heurística do protótipo, fluxos repensados, onboarding, celular, voz e tom |
-| [Cores](cores.md) | Por que a paleta mudou, escalas, tokens, regras de uso, cores de status e de nível, tabela de contraste |
-| [Design system](design-system.md) | Tipografia, espaçamento, raios, ícones, movimento e os 12 componentes com estados e regras de acessibilidade |
+| [Cores](cores.md) | A identidade roxo místico, como a paleta evoluiu, escalas, tokens, regras de uso, cores de status e de nível, tabela de contraste |
+| [Design system](design-system.md) | Tipografia, espaçamento, raios, ícones, movimento e os 13 componentes (gráficos incluídos) com estados e regras de acessibilidade |
 | [Acessibilidade](acessibilidade.md) | Checklist WCAG 2.2 AA aplicado à Nivela, como testar e definição de pronto |
 | [ADR-0005](../04-arquitetura/adr/0005-design-tokens-css.md) | Por que os tokens são variáveis CSS, sem biblioteca de componentes |
+| [ADR-0008](../04-arquitetura/adr/0008-identidade-roxo-mistico.md) | Por que a marca trocou o índigo pelo roxo místico |
 
 ## Onde o design system vive
 

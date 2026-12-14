@@ -87,7 +87,7 @@ Implementação: semana 6, junto do Dashboard.
 
 ### Celular primeiro para as tarefas curtas
 
-- Abaixo de 640 px, o menu lateral vira uma **barra inferior** com 4 itens (Meu dia, Alunos, Aulas, Pagamentos), ao alcance do polegar.
+- Abaixo de 640 px, o menu lateral vira uma **barra inferior** com 5 itens (Meu dia, Alunos, Aulas, Pagamentos, Painel), ao alcance do polegar. Cinco é o máximo: com mais, os rótulos ficam pequenos demais para ler e tocar.
 - A barra inferior não pode cobrir o campo em foco (WCAG 2.4.11): o conteúdo ganha `scroll-padding-bottom` da altura da barra.
 - Tabelas rolam na horizontal dentro do próprio card; a página nunca rola para o lado.
 - Alvos de toque têm 44 × 44 px no mínimo.

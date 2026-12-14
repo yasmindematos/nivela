@@ -3,31 +3,42 @@
  * Documentação: docs/08-design/ (cores.md e design-system.md).
  *
  * Duas camadas:
- *  1. Primitivos (--indigo-600): a paleta crua. Não use direto nos componentes.
+ *  1. Primitivos (--amethyst-600): a paleta crua. Não use direto nos componentes.
  *  2. Semânticos (--color-action): o papel de cada decisão. É o que os componentes usam.
+ *
+ * Identidade "roxo místico" (ADR-0008): ametista para ação, noite para o menu,
+ * dourado só como detalhe sobre a noite.
  */
 
 :root {
-  /* ---------- Primitivos: neutro (frio, puxado para o índigo) ---------- */
+  /* ---------- Primitivos: neutro (puxado para o ametista) ---------- */
   --neutral-0: #ffffff;
-  --neutral-50: #f6f6f9;
-  --neutral-100: #eeedf3;
-  --neutral-200: #e2e0ea;
-  --neutral-300: #c9c6d4;
-  --neutral-400: #8a8799; /* 3,5:1 sobre branco: mínimo para borda de campo */
-  --neutral-500: #686579; /* 5,64:1 sobre branco: texto mais claro permitido */
-  --neutral-700: #423f55;
-  --neutral-900: #1f1d2b;
+  --neutral-50: #f7f5f9;
+  --neutral-100: #efebf3;
+  --neutral-200: #e4dceb;
+  --neutral-300: #cbc2d4;
+  --neutral-400: #8a8096; /* 3,74:1 sobre branco: mínimo para borda de campo */
+  --neutral-500: #675e72; /* 6,14:1 sobre branco: texto mais claro permitido */
+  --neutral-700: #433a4f;
+  --neutral-900: #1f1828;
 
-  /* ---------- Primitivos: índigo (marca) ---------- */
-  --indigo-50: #f1f0fd;
-  --indigo-100: #e4e1fb;
-  --indigo-200: #c9c3f6;
-  --indigo-300: #a49bef;
-  --indigo-600: #4b3fd1;
-  --indigo-700: #3a2fb8;
-  --indigo-800: #2e2690;
-  --indigo-900: #231d6b;
+  /* ---------- Primitivos: ametista (marca) ---------- */
+  --amethyst-50: #f5f0fa;
+  --amethyst-100: #ebe2f5;
+  --amethyst-200: #d9c7ec;
+  --amethyst-300: #c7b0e0;
+  --amethyst-600: #5a2a8a;
+  --amethyst-700: #471f6e;
+  --amethyst-800: #36174f;
+  --amethyst-900: #26103a;
+
+  /* ---------- Primitivos: noite (menu) e dourado (detalhe da marca) ---------- */
+  --night-100: #e9def7;
+  --night-200: #b9a8cf;
+  --night-700: #47306a;
+  --night-800: #3a2654;
+  --night-900: #2b1a3f;
+  --gold-400: #d9b86a; /* só sobre a noite: sobre branco tem 1,91:1 */
 
   /* ---------- Primitivos: semânticas ---------- */
   --green-50: #e3f4ec;
@@ -48,12 +59,12 @@
   --color-text: var(--neutral-900);
   --color-text-secondary: var(--neutral-700);
   --color-text-muted: var(--neutral-500);
-  --color-action: var(--indigo-600);
-  --color-action-hover: var(--indigo-700);
+  --color-action: var(--amethyst-600);
+  --color-action-hover: var(--amethyst-700);
   --color-on-action: var(--neutral-0);
-  --color-selected-bg: var(--indigo-100);
-  --color-selected-text: var(--indigo-700);
-  --color-focus: var(--indigo-600);
+  --color-selected-bg: var(--amethyst-100);
+  --color-selected-text: var(--amethyst-700);
+  --color-focus: var(--amethyst-600);
   --color-success-bg: var(--green-50);
   --color-success-text: var(--green-700);
   --color-danger-bg: var(--red-50);
@@ -63,18 +74,28 @@
   --color-warning-text: var(--amber-700);
   --color-warning-strong: var(--amber-900);
 
+  /* ---------- Semânticos: menu lateral (fundo noite) ---------- */
+  --color-nav-bg: var(--night-900);
+  --color-nav-text: var(--night-100);
+  --color-nav-text-muted: var(--night-200);
+  --color-nav-hover-bg: var(--night-800);
+  --color-nav-selected-bg: var(--night-700);
+  --color-nav-selected-text: var(--neutral-0);
+  --color-nav-focus: var(--gold-400); /* o ametista some sobre a noite */
+  --color-brand-accent: var(--gold-400);
+
   /* ---------- Semânticos: níveis CEFR (mais escuro = mais avançado) ---------- */
-  --level-a1-bg: var(--indigo-50);
-  --level-a1-text: var(--indigo-800);
-  --level-a2-bg: var(--indigo-100);
-  --level-a2-text: var(--indigo-800);
-  --level-b1-bg: var(--indigo-200);
-  --level-b1-text: var(--indigo-900);
-  --level-b2-bg: var(--indigo-300);
-  --level-b2-text: var(--indigo-900);
-  --level-c1-bg: var(--indigo-600);
+  --level-a1-bg: var(--amethyst-50);
+  --level-a1-text: var(--amethyst-800);
+  --level-a2-bg: var(--amethyst-100);
+  --level-a2-text: var(--amethyst-800);
+  --level-b1-bg: var(--amethyst-200);
+  --level-b1-text: var(--amethyst-900);
+  --level-b2-bg: var(--amethyst-300);
+  --level-b2-text: var(--amethyst-900);
+  --level-c1-bg: var(--amethyst-600);
   --level-c1-text: var(--neutral-0);
-  --level-c2-bg: var(--indigo-800);
+  --level-c2-bg: var(--amethyst-800);
   --level-c2-text: var(--neutral-0);
 
   /* ---------- Tipografia ---------- */
@@ -112,7 +133,7 @@
   --radius-pill: 999px;
 
   /* ---------- Elevação, movimento e alvo ---------- */
-  --shadow-floating: 0 8px 24px rgba(31, 29, 43, 0.14);
+  --shadow-floating: 0 8px 24px rgba(31, 24, 40, 0.14);
   --duration-fast: 150ms;
   --ease-out: cubic-bezier(0.2, 0, 0, 1);
   --target-min: 44px;

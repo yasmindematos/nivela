@@ -16,7 +16,7 @@ Professores autônomos de idiomas gerenciam alunos, agenda e cobranças com plan
 |---|---|
 | 🎯 Visão e proposta de valor | [docs/00-visao-do-produto.md](docs/00-visao-do-produto.md) |
 | 🔍 Descoberta | [Personas](docs/01-discovery/personas.md) · [Alternativas](docs/01-discovery/concorrentes.md) · [Roteiro de entrevista](docs/01-discovery/roteiro-entrevista.md) |
-| 📋 Definição | [PRD do MVP](docs/02-prd/prd-mvp.md) · [A Nivela no dia a dia](docs/02-prd/prd-dia-a-dia.md) |
+| 📋 Definição | [PRD do MVP](docs/02-prd/prd-mvp.md) · [A Nivela no dia a dia](docs/02-prd/prd-dia-a-dia.md) · [Painel do mês](docs/02-prd/prd-painel.md) |
 | 🧪 Protótipo | [Protótipo clicável das 6 telas do MVP](docs/07-prototipo.md) |
 | 🎨 Design | [UX, cores, design system e acessibilidade (WCAG 2.2 AA)](docs/08-design/README.md) |
 | 📈 Métricas | [North Star, funil e eventos](docs/03-metricas.md) |
@@ -77,6 +77,7 @@ pytest
 | Aulas e diário de aula | 🟡 API pronta, tela na semana 4 |
 | Pagamentos | ⬜ semana 5 |
 | Meu dia | 🟡 API pronta, tela na semana 6 |
+| Painel do mês | 🟡 API de aulas e alunos pronta; receita e tela na semana 6 |
 | Mensagens prontas (WhatsApp) | 🟡 API pronta, tela na semana 7 |
 | Deploy | ⬜ semana 8 |
 

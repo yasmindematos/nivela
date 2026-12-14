@@ -7,7 +7,7 @@
 | **Última atualização** | 2026-12-13 |
 | **Prazo alvo** | 8 semanas |
 | **Protótipo** | [Telas clicáveis do MVP](../07-prototipo.md) |
-| **Complemento** | [A Nivela no dia a dia](prd-dia-a-dia.md): Meu dia, diário de aula e mensagens prontas |
+| **Complementos** | [A Nivela no dia a dia](prd-dia-a-dia.md): Meu dia, diário de aula e mensagens prontas · [Painel do mês](prd-painel.md) |
 
 ## 1. Contexto e problema
 
@@ -32,6 +32,7 @@ Provar que um professor com 5 a 30 alunos consegue **substituir a planilha** pel
 | E5 | Meu dia: próxima aula com contexto e pendências ([detalhes](prd-dia-a-dia.md#e5-meu-dia)) | Must |
 | E6 | Diário de aula: fechar a aula e ver o histórico do aluno ([detalhes](prd-dia-a-dia.md#e6-diário-de-aula)) | Should |
 | E7 | Mensagens prontas para o WhatsApp ([detalhes](prd-dia-a-dia.md#e7-mensagens-prontas)) | Should |
+| E8 | Painel do mês: recebido, aulas, faltas, registro e alunos que pedem atenção ([detalhes](prd-painel.md)) | Should |
 
 E5, E6 e E7 foram revistos em 2026-12-13 para a Nivela fazer parte do dia a dia da professora, e não só do administrativo da semana. O motivo e a priorização estão em [A Nivela no dia a dia](prd-dia-a-dia.md).
 
@@ -94,6 +95,10 @@ Ampliada pelas US-11 (próxima aula com contexto) e US-12 (pendências do dia), 
 ### E7: Mensagens prontas
 
 US-15 (lembrete de aula), US-16 (resumo da aula) e US-17 (lembrete de pagamento), em [A Nivela no dia a dia](prd-dia-a-dia.md#e7-mensagens-prontas).
+
+### E8: Painel do mês
+
+US-18 (o mês de relance), US-19 (comparar meses), US-20 (aulas por semana e receita dos últimos 6 meses) e US-21 (alunos que pedem atenção), em [Painel do mês](prd-painel.md#5-user-stories). O painel inicial pensado no começo do projeto virou o **Meu dia** (E5); este é outro painel, para o fim da semana e do mês.
 
 ## 5. Requisitos não funcionais
 

@@ -46,7 +46,7 @@ input, select {
 input[aria-invalid='true'] { border-color: var(--color-danger-text); }
 .field-error { margin: 0; font-size: var(--text-sm); font-weight: var(--weight-medium); color: var(--color-danger-text); }
 
-/* Foco: anel índigo de 2px em todo elemento focável */
+/* Foco: anel ametista de 2px em todo elemento focável */
 input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible {
   outline: var(--focus-ring);
   outline-offset: 2px;

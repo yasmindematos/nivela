@@ -37,12 +37,14 @@ backend/
 │   └── routers/
 │       ├── students.py  # rotas /students e /students/{id}/diary
 │       ├── lessons.py   # rotas /lessons: agendar, fechar, reabrir, mensagem
-│       └── my_day.py    # rota /my-day
+│       ├── my_day.py    # rota /my-day
+│       └── dashboard.py # rota /dashboard (Painel do mês)
 └── tests/
     ├── conftest.py      # banco em memória, relógio parado e atalhos
     ├── test_students.py
     ├── test_lessons.py
     ├── test_my_day.py
+    ├── test_dashboard.py
     └── test_messages.py
 ```
 

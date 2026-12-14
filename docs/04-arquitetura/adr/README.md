@@ -11,6 +11,7 @@ Um ADR registra **uma decisão técnica importante**: o contexto, as opções co
 | [0005](0005-design-tokens-css.md) | Design tokens em CSS puro (custom properties) | Aceita |
 | [0006](0006-diario-na-tabela-de-aulas.md) | Diário de aula em colunas da tabela de aulas, com horário local | Aceita |
 | [0007](0007-mensagens-por-link-do-whatsapp.md) | Mensagens prontas por link do WhatsApp (`wa.me`), sem integração | Aceita |
+| [0008](0008-identidade-roxo-mistico.md) | Identidade visual roxo místico: ametista, menu noite e dourado | Aceita |
 
 ## Modelo para novos ADRs
 

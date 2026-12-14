@@ -11,11 +11,12 @@ Ritmo sugerido: 6 a 10 horas por semana.
 | **3** | Cadastro e login de professor (US-01, US-02) | Hash de senha, JWT, rotas protegidas | ⬜ |
 | **4** | Multi-tenancy + aulas e diário (E3, E6) | `teacher_id`, relacionamentos entre tabelas, teste de isolamento | 🟡 API de aulas e diário pronta; faltam `teacher_id` e a tela |
 | **5** | Pagamentos e pendências (E4) | `Decimal` para dinheiro, consultas com filtros e agregação | ⬜ |
-| **6** | Meu dia (E5) + polimento de UX | Endpoints de resumo, relógio injetável para testar datas, estados de carregando/erro/vazio | 🟡 endpoint `/my-day` pronto; falta a tela |
+| **6** | Meu dia (E5) + Painel do mês (E8) | Endpoints de resumo e agregação, relógio injetável para testar datas, gráficos acessíveis, estados de carregando/erro/vazio | 🟡 `/my-day` e `/dashboard` (aulas e alunos) prontos; faltam a receita e as telas |
 | **7** | Mensagens prontas (E7) + diário na ficha + eventos de métricas | Links do WhatsApp e codificação de URL, tracking de eventos | 🟡 API de mensagens pronta; faltam a tela e os eventos |
 
-> **Revisão de 2026-12-13:** as semanas 4, 6 e 7 mudaram com [A Nivela no dia a dia](02-prd/prd-dia-a-dia.md). O dashboard virou **Meu dia**, os planos de aula viraram **diário de aula**, e entraram as **mensagens prontas**. O prazo continua de 8 semanas: a biblioteca de planos de aula foi para o backlog para abrir espaço.
 | **8** | Deploy + Postgres + case final | Variáveis de ambiente, deploy, CI completo | ⬜ |
+
+> **Revisões de 2026-12-13:** as semanas 4, 6 e 7 mudaram com [A Nivela no dia a dia](02-prd/prd-dia-a-dia.md). O dashboard pensado no começo virou **Meu dia**, os planos de aula viraram **diário de aula**, e entraram as **mensagens prontas**. Depois, o [Painel do mês](02-prd/prd-painel.md) (E8) voltou como uma tela própria, para o fim da semana e do mês, e entrou na semana 6: ele usa o mesmo conceito do Meu dia (endpoints de resumo) e precisa dos pagamentos da semana 5. O prazo continua de 8 semanas: a biblioteca de planos de aula foi para o backlog para abrir espaço.
 
 ## Como trabalhar cada semana
 

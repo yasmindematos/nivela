@@ -11,7 +11,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.database import create_db_and_tables
-from app.routers import lessons, my_day, students
+from app.routers import dashboard, lessons, my_day, students
 
 
 @asynccontextmanager
@@ -39,6 +39,7 @@ app.add_middleware(
 app.include_router(students.router)
 app.include_router(lessons.router)
 app.include_router(my_day.router)
+app.include_router(dashboard.router)
 
 
 @app.get("/health", tags=["infra"])

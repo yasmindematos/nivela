@@ -22,7 +22,7 @@ A revisão de UX e acessibilidade ([docs/08-design](../../08-design/README.md)) 
 
 **Variáveis CSS nativas em `frontend/src/styles/tokens.css`, em duas camadas:**
 
-- **primitivos** (`--indigo-600`, `--space-4`): a paleta crua;
+- **primitivos** (`--amethyst-600`, `--space-4`): a paleta crua;
 - **semânticos** (`--color-action`, `--color-text-muted`): o papel de cada decisão, que é o que os componentes usam.
 
 Os componentes são classes CSS simples em `index.css` (`.btn`, `.field`, `.level`) usadas pelos componentes React.

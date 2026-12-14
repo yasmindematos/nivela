@@ -40,7 +40,7 @@ Legenda: ✅ atende · 🟡 parcial · ❌ não atende · — ainda não se apli
 | 2.4.2 Título da página | `<title>` próprio por tela ("Alunos · Nivela") | 🟡 (um título só) | ✅ |
 | 2.4.3 Ordem do foco | O Tab segue a ordem visual | ✅ | ✅ |
 | 2.4.6 Cabeçalhos e rótulos | Títulos e rótulos descrevem o conteúdo | ✅ | ✅ |
-| 2.4.7 Foco visível | Anel índigo de 2 px em todo elemento focável | ✅ | ✅ |
+| 2.4.7 Foco visível | Anel de 2 px em todo elemento focável: ametista no conteúdo, dourado no menu escuro | ✅ | ✅ |
 | 2.4.11 Foco não encoberto | Nada fixo cobre o elemento em foco (atenção à barra inferior no celular) | ✅ | ✅ |
 | 2.5.3 Rótulo no nome | O nome acessível contém o texto visível | ✅ | ✅ |
 | 2.5.7 Movimentos de arrastar | Nenhuma ação depende de arrastar | ✅ | ✅ |

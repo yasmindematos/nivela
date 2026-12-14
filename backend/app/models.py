@@ -180,3 +180,58 @@ class MessagePublic(SQLModel):
     kind: MessageKind
     text: str
     whatsapp_url: str | None  # None quando o aluno não tem telefone válido
+
+
+# ---------------------------------------------------------------------------
+# Painel do mês (E8: US-18 a US-21). Ver docs/02-prd/prd-painel.md
+# ---------------------------------------------------------------------------
+
+
+class WeekSummary(SQLModel):
+    """Uma semana do mês (segunda a domingo, cortada nas pontas do mês)."""
+
+    start: date
+    end: date
+    done: int
+    missed: int
+    rescheduled: int
+
+
+class LessonSummary(SQLModel):
+    done: int  # realizadas
+    missed: int  # faltas
+    rescheduled: int  # remarcadas
+    to_close: int  # já terminaram e continuam agendadas
+    missed_rate: float | None  # faltas / (realizadas + faltas); None sem aulas
+    recorded: int  # realizadas com conteúdo ou dever anotado
+    recorded_rate: float | None  # recorded / done; None sem aulas realizadas
+
+
+class LevelCount(SQLModel):
+    level: CefrLevel | None  # None = aluno sem nível informado
+    count: int
+
+
+class StudentSummary(SQLModel):
+    active: int
+    levels: list[LevelCount]  # de A1 a C2, sempre nessa ordem
+
+
+class AttentionReason(str, Enum):
+    MISSED_IN_A_ROW = "missed_in_a_row"  # faltou nas últimas aulas seguidas
+    NO_RECENT_LESSON = "no_recent_lesson"  # sem aula há muitos dias e nada agendado
+
+
+class AttentionItem(SQLModel):
+    student_id: int
+    student_name: str
+    reason: AttentionReason
+    value: int  # quantas faltas seguidas, ou há quantos dias não tem aula
+
+
+class Dashboard(SQLModel):
+    month: str  # "2026-12"
+    lessons: LessonSummary  # só o mês escolhido
+    weeks: list[WeekSummary]  # só o mês escolhido
+    students: StudentSummary  # sempre hoje, independente do mês
+    attention: list[AttentionItem]  # sempre hoje, independente do mês

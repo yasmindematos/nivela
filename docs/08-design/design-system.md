@@ -6,15 +6,15 @@ Um design system é o conjunto de **decisões reutilizáveis** de interface: cor
 
 ```
 Primitivos        →   Semânticos              →   Componentes
---indigo-600          --color-action              .btn-primary
-#4b3fd1               "cor de ação"               "botão principal"
+--amethyst-600        --color-action              .btn-primary
+#5a2a8a               "cor de ação"               "botão principal"
 ```
 
-- **Primitivos:** a paleta crua (`--indigo-600`, `--space-4`). Nunca usados direto num componente.
+- **Primitivos:** a paleta crua (`--amethyst-600`, `--space-4`). Nunca usados direto num componente.
 - **Semânticos:** o papel da decisão (`--color-action`, `--color-text-muted`). É o que o código usa.
 - **Componentes:** peças da interface montadas com tokens semânticos.
 
-Por que três camadas? Se a marca trocar o índigo por verde, muda **uma linha** (o semântico `--color-action` passa a apontar para outro primitivo) e todos os botões acompanham. A decisão está registrada no [ADR-0005](../04-arquitetura/adr/0005-design-tokens-css.md).
+Por que três camadas? Se a marca trocar de cor, muda **uma linha** (o semântico `--color-action` passa a apontar para outro primitivo) e todos os botões acompanham. Foi exatamente o que aconteceu na troca do índigo pelo ametista ([ADR-0008](../04-arquitetura/adr/0008-identidade-roxo-mistico.md)): nenhum componente mudou, só os valores em `tokens.css`. A decisão está registrada no [ADR-0005](../04-arquitetura/adr/0005-design-tokens-css.md).
 
 Tokens no código: [`frontend/src/styles/tokens.css`](../../frontend/src/styles/tokens.css). Cores: [cores.md](cores.md).
 
@@ -96,11 +96,11 @@ Cada componente lista variantes, estados e as regras de acessibilidade que vêm 
 
 | Variante | Visual | Quando usar |
 |---|---|---|
-| Primário | Fundo índigo, texto branco | A ação principal da área. **Só um por área** |
+| Primário | Fundo ametista, texto branco | A ação principal da área. **Só um por área** |
 | Secundário | Fundo branco, borda `--color-border-field`, texto escuro | Ações alternativas: Cancelar, Editar |
-| Terciário | Só texto índigo, sem borda | Ações em linha de tabela: Arquivar, Registrar |
+| Terciário | Só texto ametista, sem borda | Ações em linha de tabela: Arquivar, Registrar |
 
-Estados: normal, hover (fundo mais escuro), foco (anel índigo de 2 px com 2 px de afastamento), carregando ("Salvando…" com `aria-busy="true"`).
+Estados: normal, hover (fundo mais escuro), foco (anel ametista de 2 px com 2 px de afastamento), carregando ("Salvando…" com `aria-busy="true"`).
 
 Regras:
 - `<button>` para ações, `<a href>` para navegação. Nunca `div` clicável.
@@ -149,7 +149,7 @@ Quando o status pode ser trocado, o chip vira um **chip-seletor**: um `<select>`
 
 ### 6. Selo de nível
 
-Seis variantes, de A1 a C2, com a escala de índigo descrita em [cores](cores.md#níveis-cefr). Texto do nível sempre visível. Raio `--radius-sm`, fonte de 13 px em negrito.
+Seis variantes, de A1 a C2, com a escala de ametista descrita em [cores](cores.md#níveis-cefr). Texto do nível sempre visível. Raio `--radius-sm`, fonte de 13 px em negrito.
 
 ### 7. Card e card de métrica
 
@@ -166,8 +166,10 @@ Seis variantes, de A1 a C2, com a escala de índigo descrita em [cores](cores.md
 
 ### 9. Menu de navegação
 
-- Computador: menu lateral com marca, 4 itens e o perfil no rodapé.
-- Celular: barra inferior com os mesmos 4 itens ([UX](ux.md#celular-primeiro-para-as-tarefas-curtas)).
+- Computador: menu lateral **noite** (`--color-nav-bg`) com a marca em dourado, 5 itens (Meu dia, Alunos, Aulas, Pagamentos, Painel) e o perfil no rodapé.
+- Item ativo: fundo `--color-nav-selected-bg`, texto branco e ícone dourado. Hover: `--color-nav-hover-bg`.
+- Foco no menu: anel **dourado** (`--color-nav-focus`), porque o anel ametista do conteúdo some sobre a noite.
+- Celular: barra inferior com os mesmos 5 itens ([UX](ux.md#celular-primeiro-para-as-tarefas-curtas)).
 - Item da tela atual com `aria-current="page"` e cores de seleção.
 - Primeiro elemento da página: o link **Pular para o conteúdo**, visível ao receber foco (WCAG 2.4.1).
 
@@ -188,6 +190,24 @@ Explica o que a tela mostra quando houver dados e oferece **uma** ação: "Nenhu
 ### 12. Carregando
 
 Texto específico ("Carregando alunos…") num elemento com `role="status"`, para ser anunciado. Quando as telas ficarem mais pesadas, trocar por *skeleton* (blocos cinza no formato do conteúdo).
+
+### 13. Gráficos e números
+
+Usados no [Painel do mês](../02-prd/prd-painel.md). A regra geral: o dado é a única coisa que pode chamar atenção; grade, eixos e rótulos ficam discretos.
+
+| Peça | Regra |
+|---|---|
+| **Número principal** | Um por tela, 48 px, na mesma fonte Inter (nunca uma fonte decorativa). Vem com o contexto ao lado ("de R$ 3.480 previstos") |
+| **Cartão de número** | Rótulo, valor e, quando houver, a comparação com um período nomeado ("+4 que outubro"). A comparação fica em texto secundário, sem verde ou vermelho: nem sempre "subir" é bom |
+| **Barra de progresso** | Preenchimento `--amethyst-600` sobre trilho `--amethyst-100`, a mesma família de cor |
+| **Colunas e barras** | No máximo 24 px de espessura, cantos de 4 px só na ponta e quadrados na base. Segmentos empilhados separados por 2 px de espaço, nunca por contorno |
+| **Cor por função** | Magnitude: uma cor só (ametista). Destaque: o mês escolhido em `--amethyst-600`, os outros em `--amethyst-300`. Status da aula: verde, vermelho e âmbar dos status, testados para daltonismo, sempre com legenda de ícone e nome |
+| **Rótulos** | Valor só nos pontos importantes (o mês escolhido, o maior). O resto fica no tooltip e na tabela. Texto nunca na cor da série: usa os tokens de texto |
+| **Grade e eixos** | Linha de 1 px contínua em `--color-border`. Nunca tracejada, nunca dois eixos verticais |
+| **Interação** | Cada coluna mostra o valor ao passar o mouse **e** ao receber foco do teclado |
+| **Acessibilidade** | Cada gráfico tem um nome acessível com o resumo (`role="img"` e `aria-label`) e o botão **Ver como tabela**, com os mesmos números |
+
+O que não usamos: pizza e rosca (barras alinhadas comparam melhor), dois eixos verticais no mesmo gráfico, cor nova gerada para "mais uma série".
 
 ## Como contribuir com o design system
 

@@ -25,10 +25,11 @@ O protótipo serve para três coisas:
 | 4 · Ficha e diário do aluno | Ver dados, pagamentos e o diário de aulas (conteúdo, dever e nota só sua); gerar o lembrete e o resumo da última aula | US-14, US-15, US-16 | 7 |
 | 5 · Aulas da semana | Mudar o status de cada aula e registrar uma aula nova | US-05, US-06 | 4 |
 | 6 · Pagamentos | Registrar o pagamento de um aluno pendente, ver o total recalculado e desfazer | US-07, US-08 | 5 |
+| 7 · Painel do mês | Ver quem pede atenção hoje; trocar entre novembro e dezembro e ver o recebido, as aulas, as faltas, o registro, as aulas por semana e a receita de 6 meses; abrir cada gráfico como tabela | US-18 a US-21 | 6 |
 
 ## Decisões de design
 
-- **Mesma identidade do app.** O protótipo usa os mesmos tokens do frontend (`frontend/src/styles/tokens.css`): índigo `#4b3fd1` só para ação e seleção, fundo `#f6f6f9`, texto `#1f1d2b`. A paleta inteira e o porquê de cada cor estão em [Cores](08-design/cores.md).
+- **Mesma identidade do app.** O protótipo usa os mesmos tokens do frontend (`frontend/src/styles/tokens.css`): ametista `#5a2a8a` só para ação e seleção, menu lateral noite `#2b1a3f` com detalhe dourado, fundo `#f7f5f9`, texto `#1f1828`. A paleta inteira e o porquê de cada cor estão em [Cores](08-design/cores.md).
 - **Status nunca só por cor.** Cada status de aula tem cor, ícone e texto: *Agendada* (cinza, relógio), *Realizada* (verde, visto), *Falta* (vermelho, X), *Remarcada* (âmbar, setas) e, desde a versão 3, *Para fechar* (âmbar, círculo com !). Quem não distingue cores ainda lê o status.
 - **Pendência como o PRD define.** Pendente é o aluno ativo sem pagamento registrado no mês. A tela mostra essa regra por escrito, abaixo do título.
 - **Sugestão de valor.** Ao registrar um pagamento, o valor vem preenchido com o do último pagamento do aluno. Assim a professora não digita o mesmo número todo mês, sem que a Nivela precise de um campo de mensalidade (os modelos de cobrança variam; ver riscos no PRD).
@@ -70,7 +71,9 @@ A pergunta desta versão foi: o que faz a professora abrir a Nivela **todo dia**
 
 | Mudança | Por quê | Detalhe |
 |---|---|---|
+| Nova identidade **roxo místico**: ametista para ação, menu lateral noite, logo e foco do menu em dourado | O índigo era acessível, mas genérico. A nova paleta dá personalidade e passa no mesmo contraste | [Cores](08-design/cores.md), [ADR-0008](04-arquitetura/adr/0008-identidade-roxo-mistico.md) |
 | **Painel** virou **Meu dia**, também no menu de todas as telas | O nome diz o que a tela responde: "o que eu tenho hoje?" | [PRD, E5](02-prd/prd-dia-a-dia.md#e5-meu-dia) |
+| Tela nova **7 · Painel do mês**, no fim do menu | Meu dia é para hoje; o Painel é para a sexta à tarde e o fim do mês. Fica no fim do menu porque é usado bem menos vezes | [Painel do mês](02-prd/prd-painel.md) |
 | Cartão **Próxima aula** com "Onde vocês pararam": o que trabalharam, o dever e a nota só sua da última aula | Antes, a professora abria o caderno ou o WhatsApp para lembrar. Agora o contexto está na primeira tela | US-11 |
 | **Fechar aula** no lugar de "Marcar realizada": status (Realizada, Falta, Remarcada), o que trabalharam, dever e nota só sua, na mesma tela | Fechar a aula já é o registro do diário. Uma ação em vez de duas | US-13, [ADR-0006](04-arquitetura/adr/0006-diario-na-tabela-de-aulas.md) |
 | Chips com os assuntos já usados com o aluno ("+ Present perfect") | Toque em vez de digitação, para caber nos 5 minutos entre aulas | US-13 |
@@ -87,12 +90,13 @@ No app real, **Abrir no WhatsApp** abre um link `wa.me` com o texto pronto, e a 
 
 ## Teste de usabilidade com o protótipo
 
-Junto com o [roteiro de entrevista](01-discovery/roteiro-entrevista.md), peça para um professor fazer, sem ajuda, quatro tarefas:
+Junto com o [roteiro de entrevista](01-discovery/roteiro-entrevista.md), peça para um professor fazer, sem ajuda, cinco tarefas:
 
 1. Cadastrar uma aluna nova chamada Paula, de inglês, nível A2.
 2. Fechar a aula das 10:00 de hoje (Gabriela) como realizada, anotando o que trabalharam e o dever, e enviar o resumo para ela.
 3. Antes da aula das 14:00, descobrir qual foi o dever de casa da Ana.
 4. Descobrir quem ainda não pagou dezembro e registrar o pagamento do Felipe.
+5. Descobrir quantas faltas houve em novembro e dizer qual aluno chamaria esta semana.
 
 Anote onde a pessoa hesita ou erra. Cada hesitação é uma pergunta para o próximo ajuste de tela. Na tarefa 2, cronometre: a meta da [US-13](02-prd/prd-dia-a-dia.md) é fechar a aula em até 30 segundos.
 

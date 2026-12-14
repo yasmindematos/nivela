@@ -36,6 +36,12 @@ A North Star demora para mudar. Estas métricas mudam rápido e mostram se as fu
 
 Professor cadastra **3 alunos** e **fecha 1 aula com registro** (conteúdo ou dever) em até 7 dias. Hipótese: quem chega aqui percebe que a Nivela substitui a planilha e, na aula seguinte, vê o próprio registro voltar como "onde vocês pararam".
 
+## Métricas da Nivela × métricas da professora
+
+Este documento trata das métricas **do produto**: elas dizem se a Nivela funciona. O [Painel do mês](02-prd/prd-painel.md) mostra outra coisa, as métricas **do negócio da professora**: quanto ela recebeu, quantas aulas deu, quantos alunos estão faltando.
+
+Uma métrica aparece nos dois lugares: **aulas com registro**. Para a professora, ela responde "meu diário está em dia?". Para a Nivela, é a North Star. Mostrar o número para ela reforça o hábito que o produto quer criar.
+
 ## Plano de eventos (tracking)
 
 Eventos que o produto deve registrar (na semana 7 do roadmap):
@@ -51,6 +57,7 @@ Eventos que o produto deve registrar (na semana 7 do roadmap):
 | `diary_viewed` | Abriu o diário de um aluno | total_registros |
 | `payment_recorded` | Pagamento registrado | valor |
 | `my_day_viewed` | Abriu o Meu dia | aulas_hoje, pendencias |
+| `dashboard_viewed` | Abriu o Painel do mês | mes_atual (sim/não), alunos_em_atencao |
 
 Sem dados pessoais nos eventos: nada de nome de aluno, conteúdo da aula ou nota privada, só contagens e sim/não.
 
