@@ -27,6 +27,58 @@ O protótipo serve para três coisas:
 | 6 · Pagamentos | Registrar o pagamento de um aluno pendente, ver o total recalculado e desfazer | US-07, US-08 | 5 |
 | 7 · Painel do mês | Ver quem pede atenção hoje; trocar entre novembro e dezembro e ver o recebido, as aulas, as faltas, o registro, as aulas por semana e a receita de 6 meses; abrir cada gráfico como tabela | US-18 a US-21 | 6 |
 
+### Como cada tela ficou
+
+<details open>
+<summary><b>1 · Entrar</b></summary>
+
+![Tela de entrar: painel escuro com a proposta da Nivela e o formulário de login](img/prototipo-entrar.png)
+</details>
+
+<details open>
+<summary><b>2 · Meu dia</b></summary>
+
+![Meu dia: próxima aula com onde vocês pararam, agenda de hoje e pendências](img/prototipo-meu-dia.png)
+</details>
+
+<details>
+<summary><b>3 · Alunos</b></summary>
+
+![Lista de alunos com busca, nível de cada um e a opção de mostrar arquivados](img/prototipo-alunos.png)
+</details>
+
+<details>
+<summary><b>4 · Ficha e diário do aluno</b></summary>
+
+![Ficha da Ana Souza com dados, pagamentos e o diário de aulas](img/prototipo-ficha-do-aluno.png)
+</details>
+
+<details>
+<summary><b>5 · Aulas da semana</b></summary>
+
+![Aulas da semana por dia, com o status de cada aula](img/prototipo-aulas-da-semana.png)
+</details>
+
+<details>
+<summary><b>6 · Pagamentos</b></summary>
+
+![Pagamentos de dezembro: recebidos, pendentes e total](img/prototipo-pagamentos.png)
+</details>
+
+<details>
+<summary><b>7 · Painel do mês</b></summary>
+
+![Painel do mês com alunos que pedem atenção, números do mês e gráficos](img/prototipo-painel-do-mes.png)
+</details>
+
+<details>
+<summary><b>0 · Design system</b></summary>
+
+![Design system: cores ametista, noite e dourado, status, níveis, tipografia e componentes](img/prototipo-design-system.png)
+</details>
+
+<sub>Imagens geradas a partir das telas do protótipo, com os dados de exemplo.</sub>
+
 ## Decisões de design
 
 - **Mesma identidade do app.** O protótipo usa os mesmos tokens do frontend (`frontend/src/styles/tokens.css`): ametista `#5a2a8a` só para ação e seleção, menu lateral noite `#2b1a3f` com detalhe dourado, fundo `#f7f5f9`, texto `#1f1828`. A paleta inteira e o porquê de cada cor estão em [Cores](08-design/cores.md).

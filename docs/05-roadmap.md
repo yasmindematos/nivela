@@ -18,13 +18,13 @@ Ritmo sugerido: 6 a 10 horas por semana.
 
 > **Revisões de 2026-12-13:** as semanas 4, 6 e 7 mudaram com [A Nivela no dia a dia](02-prd/prd-dia-a-dia.md). O dashboard pensado no começo virou **Meu dia**, os planos de aula viraram **diário de aula**, e entraram as **mensagens prontas**. Depois, o [Painel do mês](02-prd/prd-painel.md) (E8) voltou como uma tela própria, para o fim da semana e do mês, e entrou na semana 6: ele usa o mesmo conceito do Meu dia (endpoints de resumo) e precisa dos pagamentos da semana 5. O prazo continua de 8 semanas: a biblioteca de planos de aula foi para o backlog para abrir espaço.
 
-## Como trabalhar cada semana
+## Ritmo de cada semana
 
-1. **Segunda:** releia a user story no [PRD](02-prd/prd-mvp.md) e abra a tela correspondente no [protótipo](07-prototipo.md). Crie uma *issue* no GitHub para ela.
-2. **Durante a semana:** crie uma *branch* (`feat/nome-da-feature`), programe em pequenos commits.
-3. **Teste:** escreva pelo menos um teste por endpoint novo.
-4. **Sexta:** abra um *Pull Request* para você mesma, revise e faça o merge.
-5. **Registre:** escreva 5 linhas no [diário](diario/README.md): o que fez, o que aprendeu, o que travou.
+1. **Segunda:** releio a user story no [PRD](02-prd/prd-mvp.md), abro a tela correspondente no [protótipo](07-prototipo.md) e crio uma *issue* no GitHub para ela.
+2. **Durante a semana:** trabalho numa *branch* (`feat/nome-da-feature`), em commits pequenos.
+3. **Testes:** pelo menos um teste por endpoint novo.
+4. **Sexta:** abro um *Pull Request*, reviso o próprio código como se fosse de outra pessoa e faço o merge.
+5. **Registro:** escrevo no [diário](diario/README.md) o que entreguei, o que aprendi e onde travei.
 
 ## Backlog (v2, depois do MVP)
 
