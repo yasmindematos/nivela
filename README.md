@@ -2,6 +2,8 @@
 
 > **Cada aluno, um nível acima.** O back-office do professor autônomo de idiomas: alunos, aulas, diário de aula e pagamentos em um só lugar, com a evolução de cada aluno à vista.
 
+[![CI](https://github.com/yasmindematos/nivela/actions/workflows/ci.yml/badge.svg)](https://github.com/yasmindematos/nivela/actions/workflows/ci.yml)
+
 > ⚠️ **Projeto fictício de portfólio.** Nivela não é uma empresa real. Este repositório documenta um projeto de **Product Engineering de ponta a ponta**: da descoberta do problema ao deploy.
 
 ![Tela Meu dia: a próxima aula com o que a professora e a aluna trabalharam da última vez, a agenda de hoje com o status de cada aula e as pendências de aulas e pagamentos](docs/img/prototipo-meu-dia.png)
